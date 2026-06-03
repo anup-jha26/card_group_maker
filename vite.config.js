@@ -27,12 +27,14 @@ export default defineConfig({
           {
             src: '/images/app-icon.png',
             sizes: '192x192',
-            type: 'image/png'
+            type: 'image/png',
+            purpose: 'any maskable'
           },
           {
-            src: '/images/img (1).png', // Using the same image for larger icon formats
+            src: '/images/app-icon.png', // Using the same image for larger icon formats
             sizes: '512x512',
-            type: 'image/png'
+            type: 'image/png',
+            purpose: 'any maskable'
           }
         ]
       }
