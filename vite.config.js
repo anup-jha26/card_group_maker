@@ -16,8 +16,8 @@ export default defineConfig({
 
       // The "Manifest" tells the tablet how to display the app
       manifest: {
-        name: 'Group Maker Offline',
-        short_name: 'GroupMaker',
+        name: 'Group Maker',
+        short_name: 'Group Maker',
         description: 'Interactive offline group formation tool',
         theme_color: '#020617',
         background_color: '#020617',
@@ -25,7 +25,7 @@ export default defineConfig({
         start_url: '/',
         icons: [
           {
-            src: '/images/img (1).png', // Using your first group image as the App Icon
+            src: '/images/app-icon.png',
             sizes: '192x192',
             type: 'image/png'
           },
