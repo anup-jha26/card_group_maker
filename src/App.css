@@ -1,0 +1,81 @@
+/* Global Reset & Responsiveness */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #020617;
+}
+
+/* Custom Animations */
+@keyframes pulseText {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes shuffleLeft {
+
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+    z-index: 10;
+  }
+
+  50% {
+    transform: translateX(-80px) translateY(-10px) rotate(-15deg);
+    z-index: 30;
+  }
+}
+
+@keyframes shuffleRight {
+
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+    z-index: 20;
+  }
+
+  50% {
+    transform: translateX(80px) translateY(10px) rotate(15deg);
+    z-index: 40;
+  }
+}
+
+@keyframes dealCard {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.8);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Responsive Grid for Phones and Tablets */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(75px, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 1400px;
+  padding: 10px;
+}
+
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 20px;
+  }
+}
