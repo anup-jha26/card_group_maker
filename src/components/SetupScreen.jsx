@@ -26,9 +26,32 @@ export default function SetupScreen({ participants, setParticipants, groups, set
                     </button>
                 </form>
             </div>
-            <footer style={{ position: 'fixed', bottom: '10px', width: '100%', textAlign: 'center', color: '#64748b', fontSize: '0.75rem', letterSpacing: '1px', zIndex: 50 }}>
-                Developed by Anup Kumar Jha
-            </footer>
+            <footer style={{
+            position: 'fixed',
+            bottom: '10px',
+            left: '50%',
+            transform: 'translateX(-50%)',
+            background: 'rgba(15, 23, 42, 0.78)',
+            backdropFilter: 'blur(10px)',
+            WebkitBackdropFilter: 'blur(10px)',
+            border: '1px solid rgba(168, 85, 247, 0.45)',
+            borderRadius: '999px',
+            padding: '4px 14px',
+            color: '#cbd5e1',
+            fontSize: '0.68rem',
+            fontWeight: '600',
+            letterSpacing: '0.5px',
+            zIndex: 100,
+            whiteSpace: 'nowrap',
+            boxShadow: '0 0 12px rgba(168, 85, 247, 0.22), 0 4px 10px rgba(0, 0, 0, 0.5)'
+        }}>
+            Developed by <span style={{
+                background: 'linear-gradient(to right, #c084fc, #f472b6)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                fontWeight: '800'
+            }}>Anup Kumar Jha</span>
+        </footer>
         </div>
     );
 }
