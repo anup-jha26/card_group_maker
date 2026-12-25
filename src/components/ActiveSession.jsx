@@ -78,9 +78,32 @@ export default function ActiveSession({ deck, isShuffling, onCardClick, onReshuf
             </div>
             
             {/* Semantic Footer perfectly placed at 10px */}
-            <footer style={{ position: 'fixed', bottom: '10px', width: '100%', textAlign: 'center', color: '#64748b', fontSize: '0.75rem', letterSpacing: '1px', zIndex: 50 }}>
-                Developed by Anup Kumar Jha
-            </footer>
+            <footer style={{
+    position: 'fixed',
+    bottom: '12px',
+    left: '50%',
+    transform: 'translateX(-50%)',
+    background: 'rgba(15, 23, 42, 0.78)',
+    backdropFilter: 'blur(10px)',
+    WebkitBackdropFilter: 'blur(10px)',
+    border: '1px solid rgba(168, 85, 247, 0.45)',
+    borderRadius: '999px',
+    padding: '7px 22px',
+    color: '#cbd5e1',
+    fontSize: '0.78rem',
+    fontWeight: '600',
+    letterSpacing: '0.8px',
+    zIndex: 100,
+    whiteSpace: 'nowrap',
+    boxShadow: '0 0 18px rgba(168, 85, 247, 0.25), 0 8px 16px rgba(0, 0, 0, 0.5)'
+}}>
+    Developed by <span style={{
+        background: 'linear-gradient(to right, #c084fc, #f472b6)',
+        WebkitBackgroundClip: 'text',
+        WebkitTextFillColor: 'transparent',
+        fontWeight: '800'
+    }}>Anup Kumar Jha</span>
+</footer>
         </div>
     );
 }
